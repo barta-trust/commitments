@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "timestamp": "2026-12-02T15:32:52Z",
-  "commit_sha": "7d60912c448912e9f56a7400a1aa2cb46725ee86",
+  "timestamp": "2026-12-03T20:33:14Z",
+  "commit_sha": "397a928ed00ec53ae5e43706e076367c6feb5cf6",
   "catalogs": {
     "booth_fees": "c55ac7f9c62a58785405430914aa8058f5635d79a885dcd48429763fe737d314",
     "booth_fees_pro": "d16314e217e1b9ade7f7948edf7c0fc52498ee44d352237295ad8f4b063377cb",
@@ -10,5 +10,5 @@
     "moderation_rules": "a826984e170f2b0049140177491680fb9e63a509cf13149e181f3771820a0e28",
     "ticket_fees": "3ac246e7e5551c58b5b4eb845cb11f5b769c85bf7c429dbd01feb0529933c937"
   },
-  "signature": "ZcVMkpOg/13C8u7FKuFXKYCTSQcfvP3/ZLfl3k2Xy4Gz3TIVU0vsoE6yFpxe3FcC6roALi9gVCdYTFY/+rQzAg=="
+  "signature": "G/9bS2O1/gish97Zv12x0DNDGrnxzE9mXB5LNGokT5VO1XakMppKuA4/Adp944VVX7HXqIC9jFvgSnqQdABcAw=="
 }
